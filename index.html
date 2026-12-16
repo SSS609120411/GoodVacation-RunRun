@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5ed">
+  <meta name="description" content="送给郭耕蛋的专属考前加油站。愿你从容落笔，也记得好好爱自己。">
+  <title>郭耕蛋，加油呀！｜考前能量补给站</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="personality.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header wrap">
+    <a class="brand" href="#home"><span class="egg small"><i></i></span> 耕蛋的加油小站<span class="brand-dot">●</span></a>
+    <nav aria-label="主导航"><a href="#schedule">考试日程</a><a href="#energy">能量补给</a><a href="#letter">给你的信 <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> 一份只属于你的考前应援</div>
+        <h1>郭耕蛋，<br><span id="hero-day">每一程都要</span><span class="highlight">闪闪发光<svg viewBox="0 0 380 20" aria-hidden="true"><path d="M5 13 Q190 0 375 10 M30 19 Q200 8 340 16"/></svg></span><span class="star">✳</span></h1>
+        <p class="hero-description">把紧张交给风，把自信留给自己。<br>你认真走过的每一步，都在为下一程积攒底气。</p>
+        <div class="hero-actions"><a class="button primary" href="#energy">领取我的好运 <span>↗</span></a><a class="text-link" href="#letter">有一封信，想交给你 <span>→</span></a></div>
+        <a class="exam-ticket" href="#schedule"><span class="ticket-icon">✚</span><div><span class="ticket-label" id="exam-label">下一站的勇敢挑战</span><strong id="exam-name">职业病</strong><span class="ticket-label ticket-time" id="exam-time">2026 年 12 月 17 日 · 18:30</span></div><span class="ticket-stamp">逢考顺利</span></a>
+      </div>
+      <div class="hero-art">
+        <span class="handwriting top-note">生活里的你，已经很棒了呀！</span>
+        <div class="photo-frame"><span class="tape"></span><img src="微信图片_2026-12-16_155532_659.jpg" alt="郭耕蛋站在蓝天与绿草之间，向阳微笑" fetchpriority="high"><div class="photo-caption"><span>把这份晴朗，带进考场。</span><span>☺</span></div></div>
+        <div class="lucky-sticker"><span>GOOD LUCK</span><strong>好 运<br>蛋 生</strong><span>JUST FOR YOU</span></div>
+        <span class="doodle-spark">✧</span><div class="little-note">今日诊断：你超棒！<br><span>处方：自信 × 一整颗心 ♡</span></div>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div>✳ 好运正在赶来 &nbsp; / &nbsp; 认真付出都有回响 &nbsp; / &nbsp; 郭耕蛋，稳稳的！ &nbsp; / &nbsp; TAKE A BREATH, YOU GOT THIS &nbsp; / &nbsp; ✳ 好运正在赶来 &nbsp; / &nbsp; 认真付出都有回响 &nbsp; / &nbsp; 郭耕蛋，稳稳的！</div></div>
+    <section class="wrap section" id="schedule" aria-labelledby="schedule-title">
+      <div class="section-heading"><div><span class="eyebrow">YOUR EXAM JOURNEY</span><h2 id="schedule-title">一场一场，陪你走过 <span>✳</span></h2></div><p>从冬日到新年，<br>每一站都为你加油。</p></div>
+      <div class="schedule-summary" id="schedule-summary" aria-live="polite">把日程理好，把心放稳。下一站：职业病。</div>
+      <ol class="schedule-list" id="schedule-list"></ol>
+      <p class="schedule-footnote">时间均为北京时间；“时间已到”仅按开考时间标记，不代表考试已结束或已参加。请以学校最新通知为准。</p>
+      <details class="schedule-source"><summary>查看原始日程表 ↗</summary><p>按照片整理的考试日程，具体安排请以学校最新通知为准。</p><a href="考试日程表.jpg" target="_blank" rel="noopener"><img src="考试日程表.jpg" alt="原始考试日程表，列有2026年12月10日至2027年1月13日的11场考试" loading="lazy"></a></details>
+    </section>
+    <section class="moments wrap section" id="moments">
+      <div class="section-heading"><div><span class="eyebrow">01 / LITTLE MOMENTS</span><h2>你本来，就很闪亮 <span>✧</span></h2></div><p>生活不只有考试，<br>还有这么多值得收藏的你。</p></div>
+      <div class="gallery" id="gallery"></div>
+      <p class="gallery-tip">11 张快乐日常，都在这里 · 点击可查看完整大图，左右切换 ↗</p>
+    </section>
+    <section class="energy-section" id="energy"><div class="wrap section">
+      <div class="section-heading"><div><span class="eyebrow">02 / A LITTLE BOOST</span><h2>来，给自己充点电 <span>↗</span></h2></div><p>不用一直绷紧，<br>在这里，休息一下也没关系。</p></div>
+      <div class="energy-grid">
+        <article class="fortune-card"><span class="card-label">好运补给 · 无限供应</span><span class="fortune-doodle">✴</span><div class="fortune-content" aria-live="polite"><span id="fortune-tag">你的第一支好运签</span><h3 id="fortune-title">今日宜：相信自己</h3><p id="fortune-text">那些背过的、写过的、认真想过的，<br>都会在需要的时候，给你一点底气。</p></div><button class="button dark" id="draw">抽一支专属加油签 <span>↻</span></button><span class="tiny-note">每一支，都是有人在为你加油。</span></article>
+        <article class="breathing-card"><span class="card-label">心情补给 · 慢下来就好</span><div class="breath-area"><div class="breath-circle" id="breath-circle"><span id="breath-label">呼——吸——</span><small id="breath-count">给自己 30 秒</small></div></div><h3>紧张的话，就一起呼吸</h3><p id="breath-message" aria-live="polite">放松肩膀，暂时把“万一”放在一边。</p><button class="button outline" id="breathe">开始 30 秒放松 <span>♡</span></button></article>
+      </div>
+    </div></section>
+    <section class="wrap section checklist-section"><div><span class="eyebrow">A GENTLE REMINDER</span><h2>出发前的小小叮嘱</h2><p>勾选一项，把安心多装进口袋一点。</p></div><div class="checklist"><label><input type="checkbox"><span>证件和考试用品，提前放进包里</span></label><label><input type="checkbox"><span>确认考试时间、地点和出发路线</span></label><label><input type="checkbox"><span>喝点水，吃好饭，今晚好好睡觉</span></label><label><input type="checkbox"><span>告诉自己：我已经很努力了</span></label><p id="check-message" aria-live="polite">慢慢准备，从容出发。♡</p></div></section>
+    <section class="letter-section" id="letter"><div class="wrap letter-layout"><div class="letter-side"><span class="eyebrow">03 / A LETTER FOR YOU</span><h2>有些话，<br>想认真告诉你。</h2><div class="egg large"><i></i></div><p class="handwriting">To：勇敢的郭耕蛋同学</p></div><article class="letter"><span class="letter-top">一封考前来信 <span>♡</span></span><h3>亲爱的郭耕蛋：</h3><p>从「职业病」到接下来的每一场考试，这段日子辛苦啦。知道你可能还有一点紧张，所以把这份小小的加油，偷偷装进了这里。</p><p>学医的路不容易，那些长长的知识点、反复翻过的书页，还有只有自己才知道的努力，都不是白费的。你正在一点一点，成为更有力量的自己。</p><p>走进考场的时候，记得先深呼吸。认真读题，慢慢思考，遇到暂时没想起来的，就先往前走。你不需要每一秒都完美，只需要一步一步完成。</p><p>也想让你知道：你的可爱、认真和闪闪发光，从来不由一张试卷定义。考完之后，去吃点喜欢的，看看天空，好好奖励自己。</p><p class="letter-emphasis">愿你下笔有底气，合卷有笑意。<br>郭耕蛋，放心去考吧，有人在为你加油。</p><div class="signature">来自，一个一直支持你的好朋友 <span>↗</span></div></article></div></section>
+    <section class="final-cheer wrap"><span class="eyebrow">YOU'VE GOT THIS</span><h2>郭耕蛋，加油呀<span>！</span></h2><p>愿每一次出发，都有勇气和满满的好运陪着你。</p><button class="button primary" id="cheer">收下这个大大的加油 <span>♡</span></button><span id="cheer-message" class="cheer-message" aria-live="polite"></span></section>
+  </main>
+  <footer class="wrap"><span>为郭耕蛋，认真制作的一点点偏爱。</span><span>WITH LOVE & A LITTLE LUCK ✳</span></footer>
+  <dialog id="lightbox"><button class="close" aria-label="关闭照片">×</button><button class="photo-prev" aria-label="上一张">←</button><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="photo-next" aria-label="下一张">→</button></dialog>
+</body>
+</html>
